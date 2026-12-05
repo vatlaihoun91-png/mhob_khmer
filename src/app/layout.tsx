@@ -1,17 +1,7 @@
 import type { Metadata } from "next";
 
-// localFont
-import localFont from 'next/font/local'
-
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { NavbarComponent } from "@/components/lyout/navbar/NavbarComponent";
-import {Suspense } from "react";
-
-const googleSans = localFont({
-  src:'../fonts/google_sans_font_mediumitalics.ttf'
-})
-
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

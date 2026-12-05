@@ -1,7 +1,10 @@
-'use client'
+import { Suspense } from "react";
+import SearchPageContent from "@/components/search/SearchPageContent";
 
-import { usePathname,useRouter, useSearchParams } from "next/navigation"
-
-export default function SearchPage(){
-    // usePathname - catch route 
+export default function SearchPage() {
+  return (
+    <Suspense fallback={<p role="status">Loading search...</p>}>
+      <SearchPageContent />
+    </Suspense>
+  );
 }

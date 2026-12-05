@@ -1,8 +1,9 @@
+import React from 'react'
 
 export default function ContactPage() {
   return (
     <div>
-      Contact Page
+      <h1>contact</h1>
     </div>
   )
 }

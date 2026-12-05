@@ -2,6 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
+<<<<<<< HEAD
     <main className="flex min-h-screen items-center justify-center bg-[#f2f2f1] px-6 py-12">
       <div className="flex w-full max-w-[47.5rem] flex-col items-center justify-center text-center">
         <h1 className="text-[5.5rem] font-black leading-none tracking-[-0.08em] text-[#2f4255] sm:text-[7rem] lg:text-[9rem]">
@@ -26,3 +27,17 @@ export default function NotFound() {
     </main>
   );
 }
+=======
+    <main className="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center gap-4 p-6 text-center">
+      <p className="text-sm font-semibold text-muted-foreground">404</p>
+      <h1 className="text-3xl font-semibold">Page not found</h1>
+      <p className="text-muted-foreground">
+        The page you are looking for does not exist.
+      </p>
+      <Link href="/" className="underline underline-offset-4">
+        Return home
+      </Link>
+    </main>
+  );
+}
+>>>>>>> be06f63 (update code register page and login page)

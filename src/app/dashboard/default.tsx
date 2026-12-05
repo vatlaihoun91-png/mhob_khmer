@@ -1,5 +1,3 @@
-
-
-export default function DashboardDefaultPage() {
+export default function DashboardDefault() {
   return null;
 }

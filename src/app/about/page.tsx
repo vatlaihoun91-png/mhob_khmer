@@ -1,8 +1,9 @@
+import React from 'react'
 
-export default function AboutPage() {
+export default function homePage() {
   return (
     <div>
-      About Page
+      
     </div>
   )
 }
